@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/0kyn313b6-bvt.css","style"]
+:HL["/_next/static/chunks/10yh4va1t_s1j.css","style"]
+:HL["/_next/static/chunks/0l7mygujn08_o.css","style"]
+:HL["/assets/cerave-small-new.png","image"]
+:HL["/assets/orgain-thumbnail.png","image"]
+:HL["/assets/myntra-thumbnail.png","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"our-work","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"netflix","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"mJblBgQU3ZM5lXWvlqRsE"}
